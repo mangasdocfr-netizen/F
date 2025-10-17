@@ -76,7 +76,7 @@
     "express": "4.21.1",
     "express-rate-limit": "6.5.1",
     "futoin-hkdf": "1.5.1",
-    "knex": "2.4.0",
+    "knex": "3.1.0",
     "latest-version": "5.1.0",
     "mime-types": "2.1.35",
     "puppeteer": "24.4.0",
